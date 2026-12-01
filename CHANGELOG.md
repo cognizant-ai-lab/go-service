@@ -1,6 +1,6 @@
 # 0.0.1
 
-* test commit, unsigned, not enforced
+* test commit, unsigned, enforced
 
 * Initial release
 
