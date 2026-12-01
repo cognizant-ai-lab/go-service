@@ -1,7 +1,5 @@
 # 0.0.1
 
-* test commit, unsigned, enforced via ruleset (not branch)
-
 * Initial release
 
 # 0.0.2
